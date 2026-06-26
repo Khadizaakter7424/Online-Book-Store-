@@ -1,0 +1,4 @@
+Server running on http://localhost:3100 
+Shop: http://localhost:3100 /welcome.html
+Admin: http://localhost:3100 /admin.html
+MongoDB connected
